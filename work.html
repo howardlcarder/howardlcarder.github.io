@@ -22,23 +22,29 @@
     .hc-page-hero h1 { font-family: 'Libre Baskerville', serif; font-size: 38px; font-weight: 700; line-height: 1.2; color: #1a1f2e; margin-bottom: 18px; max-width: 600px; }
     .hc-page-hero h1 em { font-style: italic; color: #C2853A; }
     .hc-page-hero p { font-size: 16px; font-weight: 300; line-height: 1.8; color: #4a5068; max-width: 620px; }
-    .hc-section { padding: 52px 36px; }
-    .hc-section-label { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #9a97a0; margin-bottom: 6px; }
-    .hc-section-intro { font-size: 15px; color: #6b6e7e; max-width: 560px; margin-bottom: 32px; line-height: 1.6; }
+    .hc-category { padding: 48px 36px; }
+    .hc-category:nth-child(even) { background: #f5f3ec; }
+    .hc-category-header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
+    .hc-category-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; padding: 6px 14px; border-radius: 3px; white-space: nowrap; }
+    .cat-security { background: #1a1f2e; color: #FAFAF7; }
+    .cat-av { background: #C2853A; color: #FAFAF7; }
+    .cat-public { background: #5a7fa8; color: #FAFAF7; }
+    .hc-category-line { flex: 1; height: 1px; background: #e8e5de; }
+    .hc-category-count { font-size: 11px; color: #9a97a0; white-space: nowrap; }
     .hc-samples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .hc-sample { padding: 24px 22px; border: 1px solid #e8e5de; border-radius: 6px; background: #fff; display: flex; flex-direction: column; }
     .hc-sample-tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 9px; border-radius: 3px; margin-bottom: 14px; align-self: flex-start; }
     .hc-tag-case { background: #edf0f5; color: #1a1f2e; }
     .hc-tag-leadership { background: #fdf3e6; color: #8a5e1a; }
-    .hc-tag-tech { background: #eaf0f7; color: #2c5278; }
-    .hc-tag-press { background: #eaf0f7; color: #2c5278; }
+    .hc-tag-feature { background: #eaf0f7; color: #2c5278; }
+    .hc-tag-press { background: #f0f4f8; color: #2c5278; }
     .hc-tag-cover { background: #fdf3e6; color: #8a5e1a; border: 1px solid #C2853A; }
     .hc-sample h4 { font-family: 'Libre Baskerville', serif; font-size: 14px; font-weight: 700; color: #1a1f2e; line-height: 1.45; margin-bottom: 10px; }
     .hc-sample p { font-size: 13px; color: #8a8d9a; line-height: 1.6; flex: 1; }
     .hc-sample-pub { margin-top: 14px; font-size: 12px; color: #b0b2bc; font-style: italic; }
     .hc-read-link { display: inline-block; margin-top: 12px; font-size: 12px; color: #C2853A; text-decoration: none; font-weight: 500; }
     .hc-divider { border: none; border-top: 1px solid #e8e5de; margin: 0 36px; }
-    .hc-clients { padding: 52px 36px; background: #f5f3ec; }
+    .hc-clients { padding: 52px 36px; }
     .hc-clients h2 { font-family: 'Libre Baskerville', serif; font-size: 22px; font-weight: 700; color: #1a1f2e; margin-bottom: 8px; }
     .hc-clients-intro { font-size: 14px; color: #6b6e7e; max-width: 560px; margin-bottom: 36px; line-height: 1.6; }
     .hc-client-group { margin-bottom: 32px; }
@@ -62,9 +68,9 @@
       .hc-page-hero { padding: 40px 20px 32px; }
       .hc-page-hero h1 { font-size: 30px; }
       .hc-samples { grid-template-columns: 1fr; }
+      .hc-category { padding: 36px 20px; }
       .hc-cta-bar { flex-direction: column; gap: 24px; text-align: center; padding: 40px 20px; }
       .hc-contact-info { text-align: center; }
-      .hc-section { padding: 40px 20px; }
     }
   </style>
 </head>
@@ -83,14 +89,17 @@
   <div class="hc-page-hero">
     <p class="hc-eyebrow">Work</p>
     <h1>Writing that works <em>in the real world</em></h1>
-    <p>A selection of published work across security technology and professional AV — case studies, thought leadership, technology features, and more. Most of what I write is ghostwritten and confidential; what appears here is published work I can share.</p>
+    <p>A selection of published work across security technology, professional AV, and public sector markets. Most of what I write is ghostwritten and confidential; what appears here is published work I can share.</p>
   </div>
 
-  <section class="hc-section">
-    <p class="hc-section-label">Featured Samples</p>
-    <p class="hc-section-intro">Organized by format — the way a client or editor is most likely to be looking.</p>
+  <!-- SECURITY TECHNOLOGY -->
+  <section class="hc-category">
+    <div class="hc-category-header">
+      <span class="hc-category-tag cat-security">Security Technology</span>
+      <div class="hc-category-line"></div>
+      <span class="hc-category-count">7 pieces</span>
+    </div>
     <div class="hc-samples">
-
       <div class="hc-sample">
         <span class="hc-sample-tag hc-tag-cover">Cover Story</span>
         <h4>Can AI Technology Really Stop School Violence Before It Happens?</h4>
@@ -98,39 +107,13 @@
         <p class="hc-sample-pub">Security Executive</p>
         <a class="hc-read-link" href="Security-Executive-JulyAugust-2026.pdf" target="_blank">Read the issue →</a>
       </div>
-
       <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-tech">Technology Feature</span>
+        <span class="hc-sample-tag hc-tag-feature">Technology Feature</span>
         <h4>Can AI Technology Really Stop School Violence Before It Happens?</h4>
-        <p>The same article as published on SecurityInfoWatch — examining AI threat detection in K-12 schools and why the answer is more layered than any single case would suggest.</p>
+        <p>The same article as published on SecurityInfoWatch — AI threat detection in K-12 schools and why the answer is more layered than any single case would suggest.</p>
         <p class="hc-sample-pub">Security InfoWatch</p>
         <a class="hc-read-link" href="https://www.securityinfowatch.com/security-executives/article/55391536/can-ai-technology-really-stop-school-violence-before-it-happens" target="_blank">Read article →</a>
       </div>
-
-      <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-case">Case Study</span>
-        <h4>The University of Arizona May Be Setting a New Industry Trend in Campus Security</h4>
-        <p>How one major university is reshaping campus security strategy — and setting a model for institutions nationwide.</p>
-        <p class="hc-sample-pub">Security InfoWatch</p>
-        <a class="hc-read-link" href="https://www.securityinfowatch.com/school-security/article/55305202/the-university-of-arizona-may-be-setting-a-new-industry-trend-in-campus-security" target="_blank">Read article →</a>
-      </div>
-
-      <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-case">Case Study</span>
-        <h4>Prison Security Looks Skyward with Advanced Drone Detection Network</h4>
-        <p>A correctional facility deploys a sophisticated drone detection system — a look at the technology, the challenge, and the solution.</p>
-        <p class="hc-sample-pub">Security InfoWatch</p>
-        <a class="hc-read-link" href="https://www.securityinfowatch.com/perimeter-security/robotics/unmanned-aerial-vehicles-drones/article/55241247/prison-security-looks-skyward-with-advanced-drone-detection-network" target="_blank">Read article →</a>
-      </div>
-
-      <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-case">Case Study</span>
-        <h4>Houston First Develops Smart City Tech Initiatives</h4>
-        <p>How Houston's premier convention and event facilities leveraged video technology to advance smart city infrastructure.</p>
-        <p class="hc-sample-pub">Milestone Systems</p>
-        <a class="hc-read-link" href="https://www.milestonesys.com/resources/content/customer-stories/houston-first-develops-smart-citiy-tech-initiatives/" target="_blank">Read story →</a>
-      </div>
-
       <div class="hc-sample">
         <span class="hc-sample-tag hc-tag-leadership">Thought Leadership</span>
         <h4>The Moment Workplace Incivility Became a Critical Threat Assessment Priority</h4>
@@ -138,23 +121,154 @@
         <p class="hc-sample-pub">Security InfoWatch</p>
         <a class="hc-read-link" href="https://www.securityinfowatch.com/security-executives/article/55356303/the-moment-workplace-incivility-became-a-critical-threat-assessment-priority" target="_blank">Read article →</a>
       </div>
-
       <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-tech">Technology Feature</span>
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>The University of Arizona May Be Setting a New Industry Trend in Campus Security</h4>
+        <p>How one major university is reshaping campus security strategy and setting a model for institutions nationwide.</p>
+        <p class="hc-sample-pub">Security InfoWatch</p>
+        <a class="hc-read-link" href="https://www.securityinfowatch.com/school-security/article/55305202/the-university-of-arizona-may-be-setting-a-new-industry-trend-in-campus-security" target="_blank">Read article →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Prison Security Looks Skyward with Advanced Drone Detection Network</h4>
+        <p>A correctional facility deploys a sophisticated drone detection system — the technology, the challenge, and the solution.</p>
+        <p class="hc-sample-pub">Security InfoWatch</p>
+        <a class="hc-read-link" href="https://www.securityinfowatch.com/perimeter-security/robotics/unmanned-aerial-vehicles-drones/article/55241247/prison-security-looks-skyward-with-advanced-drone-detection-network" target="_blank">Read article →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Merit Medical Enhances Manufacturing Controls with Innovative Video Monitoring</h4>
+        <p>A global medical device manufacturer uses video technology to strengthen quality control and contamination prevention on the production floor.</p>
+        <p class="hc-sample-pub">Milestone Systems</p>
+        <a class="hc-read-link" href="https://www.milestonesys.com/customer-stories/manufacturing-contamination-control/" target="_blank">Read story →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Forsythe Data Center Drives New Business with Server Cabinet Locks</h4>
+        <p>A large data center deploys HES server cabinet locks to offer individualized access control and detailed audit trail accountability.</p>
+        <p class="hc-sample-pub">HES / Forsythe Data Centers</p>
+        <a class="hc-read-link" href="Forsythe_Data_Centers.pdf" target="_blank">Read story →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFESSIONAL AV -->
+  <section class="hc-category">
+    <div class="hc-category-header">
+      <span class="hc-category-tag cat-av">Professional AV</span>
+      <div class="hc-category-line"></div>
+      <span class="hc-category-count">7 pieces</span>
+    </div>
+    <div class="hc-samples">
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Merging the Historic with the State-of-the-Art</h4>
+        <p>Haywood House, a mid-1800s East Texas landmark turned upscale restaurant, preserves its historic charm with hidden loudspeakers and a flexible audio control platform from AtlasIED.</p>
+        <p class="hc-sample-pub">AtlasIED</p>
+        <a class="hc-read-link" href="Historic_Haywood_House.pdf" target="_blank">Read story →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Renkus-Heinz Equips Music-Focused Lutheran Church with Sound Solutions to Make a Joyful Noise</h4>
+        <p>A historic Houston congregation solves a classic challenge — upgrading audio quality while preserving the visual aesthetics of their beloved sanctuary.</p>
+        <p class="hc-sample-pub">Renkus-Heinz</p>
+        <a class="hc-read-link" href="A_Joyful_Noise.pdf" target="_blank">Read story →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Building a Technology Framework of Excellence in Health and Healing</h4>
+        <p>The Emory Musculoskeletal Institute deploys LG display technology to create one of the most advanced, patient-centered healthcare environments in the country.</p>
+        <p class="hc-sample-pub">LG Business Solutions</p>
+        <a class="hc-read-link" href="Emry_MSK_for_LG.pdf" target="_blank">Read story →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>On a Journey to Bring the Human Touch Back to Healthcare</h4>
+        <p>How MDM Healthcare and LG Business Solutions are using display technology to rebuild patient-provider connection in the post-pandemic clinical environment.</p>
+        <p class="hc-sample-pub">LG Business Solutions</p>
+        <a class="hc-read-link" href="MDM_Health_for_LG.pdf" target="_blank">Read story →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-feature">Technology Feature</span>
+        <h4>The UPS+PDU Ecosystem: A Systems Approach to AV Power</h4>
+        <p>A deep look at how AV professionals approach power management and why a systems-level understanding of UPS and PDU is essential for reliable installations.</p>
+        <p class="hc-sample-pub">Middle Atlantic Products</p>
+        <a class="hc-read-link" href="UPS_Power_for_MAP.pdf" target="_blank">Read article →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-press">Press Release</span>
+        <h4>Tektronix to Showcase PRISM HDR at NAB 2019</h4>
+        <p>Tektronix announces HDR video production and monitoring capabilities for its PRISM Media Monitoring and Analysis Platform ahead of NAB Show Las Vegas.</p>
+        <p class="hc-sample-pub">Tektronix</p>
+        <a class="hc-read-link" href="Tektronix_Prism_HDR.pdf" target="_blank">Read release →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-feature">Industry Report</span>
         <h4>Outdoor Technology Installations on the Rise in 2025</h4>
-        <p>CE Pro's 2026 Outdoor Technology Deep Dive — survey data and integrator insights on backyard AV, networking, and security from across the country.</p>
+        <p>CE Pro's 2026 Outdoor Technology report — survey data and integrator insights on backyard AV, networking, and security from across the country.</p>
         <p class="hc-sample-pub">CE Pro</p>
         <a class="hc-read-link" href="CEP26-OutdoorTech-DeepDive.pdf" target="_blank">Read the report →</a>
       </div>
+    </div>
+  </section>
 
+  <!-- PUBLIC SECTOR & SMART CITIES -->
+  <section class="hc-category">
+    <div class="hc-category-header">
+      <span class="hc-category-tag cat-public">Public Sector &amp; Smart Cities</span>
+      <div class="hc-category-line"></div>
+      <span class="hc-category-count">7 pieces</span>
+    </div>
+    <div class="hc-samples">
       <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-press">Tech Press Release</span>
-        <h4>Milestone Systems Strengthens Security Operations with XProtect 2026 R1 and Arcules Updates</h4>
-        <p>Expanded cloud capabilities and security operations enhancements for a global video management software leader.</p>
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Data-Driven Policing Transforms the City of Hartford's Fight Against Crime</h4>
+        <p>How Hartford's police department leveraged open platform video technology to drive smarter, faster, and more effective crime response.</p>
         <p class="hc-sample-pub">Milestone Systems</p>
-        <a class="hc-read-link" href="https://www.milestonesys.com/company/news/press-releases/2026-r1-and-arcules-updates/" target="_blank">Read release →</a>
+        <a class="hc-read-link" href="https://www.milestonesys.com/customer-stories/city-of-hartford-fights-crime/" target="_blank">Read story →</a>
       </div>
-
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Lancaster Citizens Transform City Safety with Open Platform Video Technology</h4>
+        <p>A community-driven public safety initiative that put advanced video technology to work protecting the people of Lancaster.</p>
+        <p class="hc-sample-pub">Milestone Systems</p>
+        <a class="hc-read-link" href="https://www.milestonesys.com/customer-stories/lancaster-public-safety/" target="_blank">Read story →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Houston First Develops Smart City Tech Initiatives</h4>
+        <p>How Houston's premier convention and event facilities leveraged video technology to advance smart city infrastructure.</p>
+        <p class="hc-sample-pub">Milestone Systems</p>
+        <a class="hc-read-link" href="https://www.milestonesys.com/resources/content/customer-stories/houston-first-develops-smart-citiy-tech-initiatives/" target="_blank">Read story →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-case">Case Study</span>
+        <h4>Lincoln School in Argentina Secures Campus with Milestone Open Platform Video</h4>
+        <p>An international school in Buenos Aires deploys a scalable, open platform video solution to protect students, staff, and facilities.</p>
+        <p class="hc-sample-pub">Milestone Systems</p>
+        <a class="hc-read-link" href="https://www.milestonesys.com/customer-stories/school-safety/" target="_blank">Read story →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-press">Press Release</span>
+        <h4>Wi-Fiber's Advanced Network Integration Revolutionizes Municipal Services Across the U.S.</h4>
+        <p>Wi-Fiber announces how its innovative network integration is transforming the delivery of municipal services through faster, smarter connectivity.</p>
+        <p class="hc-sample-pub">Wi-Fiber</p>
+        <a class="hc-read-link" href="WiFiber_Municipal_Network.pdf" target="_blank">Read release →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-press">Press Release</span>
+        <h4>Wi-Fiber, T-Mobile 5G, and AWS: Pioneering the Future of Smart City Connectivity</h4>
+        <p>Wi-Fiber announces strategic partnerships with T-Mobile 5G and AWS, marking a significant step forward in smart city technology evolution.</p>
+        <p class="hc-sample-pub">Wi-Fiber</p>
+        <a class="hc-read-link" href="WiFiber_Pioneering_Smart_City.pdf" target="_blank">Read release →</a>
+      </div>
+      <div class="hc-sample">
+        <span class="hc-sample-tag hc-tag-press">Press Release</span>
+        <h4>Wi-Fiber's Strategic Network Solutions Propel Significant Cost Savings in Public Sector Operations</h4>
+        <p>Wi-Fiber sets a new benchmark in the public sector with advanced network solutions engineered to drive cost savings and enhance service delivery.</p>
+        <p class="hc-sample-pub">Wi-Fiber</p>
+        <a class="hc-read-link" href="WiFiber_Propels_Public_Sector.pdf" target="_blank">Read release →</a>
+      </div>
     </div>
   </section>
 
@@ -163,7 +277,6 @@
   <section class="hc-clients">
     <h2>Companies &amp; Publications</h2>
     <p class="hc-clients-intro">A selection of the brands, technology companies, and publications I've written for — across security technology, professional AV, and enterprise markets.</p>
-
     <div class="hc-client-group">
       <p class="hc-client-group-label">Security Technology</p>
       <div class="hc-client-tags">
@@ -178,25 +291,26 @@
         <span class="hc-client-tag">Hitachi</span>
       </div>
     </div>
-
     <div class="hc-client-group">
       <p class="hc-client-group-label">Professional AV &amp; Technology</p>
       <div class="hc-client-tags">
         <span class="hc-client-tag av">HARMAN International</span>
         <span class="hc-client-tag av">JBL</span>
         <span class="hc-client-tag av">Renkus-Heinz</span>
+        <span class="hc-client-tag av">AtlasIED</span>
         <span class="hc-client-tag av">Audinate</span>
         <span class="hc-client-tag av">Martin Lighting</span>
         <span class="hc-client-tag av">NewTek Video</span>
+        <span class="hc-client-tag av">Tektronix</span>
         <span class="hc-client-tag av">SunBrightTV</span>
         <span class="hc-client-tag av">DNP Imaging</span>
         <span class="hc-client-tag av">Legrand North America</span>
         <span class="hc-client-tag av">LG Business Solutions</span>
+        <span class="hc-client-tag av">Middle Atlantic Products</span>
         <span class="hc-client-tag av">Intel</span>
         <span class="hc-client-tag av">Nutanix</span>
       </div>
     </div>
-
     <div class="hc-client-group">
       <p class="hc-client-group-label">Publications</p>
       <div class="hc-client-tags">
