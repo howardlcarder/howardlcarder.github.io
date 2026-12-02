@@ -84,6 +84,14 @@
       .hc-cta-bar { flex-direction: column; gap: 24px; text-align: center; padding: 40px 20px; }
       .hc-contact-info { text-align: center; }
     }
+    /* Article art: thumbnail on the left of cards that have art */
+    .hc-sample.has-art { flex-direction: row; gap: 16px; align-items: flex-start; }
+    .hc-body { display: flex; flex-direction: column; flex: 1; min-width: 0; align-self: stretch; }
+    .hc-art { flex: 0 0 96px; display: block; border-radius: 3px; overflow: hidden; border: 1px solid #e8e5de; box-shadow: 0 1px 2px rgba(26,31,46,.12), 0 4px 12px rgba(26,31,46,.10); transition: transform .2s ease; }
+    .hc-art:hover { transform: translateY(-2px); }
+    .hc-art img { display: block; width: 100%; height: auto; }
+    @media (prefers-reduced-motion: reduce) { .hc-art { transition: none; } }
+    @media (max-width: 768px) { .hc-art { flex-basis: 80px; } }
   </style>
 </head>
 <body>
@@ -112,12 +120,15 @@
       <span class="hc-category-count">9 pieces</span>
     </div>
     <div class="hc-samples">
-      <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-cover">Cover Story</span>
-        <h4>Can AI Technology Really Stop School Violence Before It Happens?</h4>
-        <p>The July/August 2026 cover story for Security Executive, examining AI-powered threat detection in K-12 schools, where it works, where it fails, and why the human element still matters most.</p>
-        <p class="hc-sample-pub">Security Executive</p>
-        <a class="hc-read-link" href="Security-Executive-JulyAugust-2026.pdf" target="_blank">Read the issue →</a>
+      <div class="hc-sample has-art">
+        <a class="hc-art" href="Security-Executive-JulyAugust-2026.pdf" target="_blank"><img src="art-se-k12-cover.jpg" alt="Security Executive July/August 2026 cover: AI + School Security" width="600" loading="lazy"></a>
+        <div class="hc-body">
+          <span class="hc-sample-tag hc-tag-cover">Cover Story</span>
+          <h4>Can AI Technology Really Stop School Violence Before It Happens?</h4>
+          <p>The July/August 2026 cover story for Security Executive, examining AI-powered threat detection in K-12 schools, where it works, where it fails, and why the human element still matters most.</p>
+          <p class="hc-sample-pub">Security Executive</p>
+          <a class="hc-read-link" href="Security-Executive-JulyAugust-2026.pdf" target="_blank">Read the issue →</a>
+        </div>
       </div>
       <div class="hc-sample">
         <span class="hc-sample-tag hc-tag-feature">Technology Feature</span>
@@ -228,26 +239,35 @@
         <p class="hc-sample-pub">Tektronix</p>
         <a class="hc-read-link" href="Tektronix_Prism_HDR.pdf" target="_blank">Read release →</a>
       </div>
-      <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-feature">Industry Report</span>
-        <h4>Outdoor Technology Installations on the Rise in 2025</h4>
-        <p>CE Pro's 2026 Outdoor Technology research: 47% of integrators saw outdoor installs increase, nearly 70% expect growth in 2026, and projects now reach well beyond audio into video, networking, and security.</p>
-        <p class="hc-sample-pub">CE Pro</p>
-        <a class="hc-read-link" href="CEP26-OutdoorTech-DeepDive.pdf" target="_blank">Read the report →</a>
+      <div class="hc-sample has-art">
+        <a class="hc-art" href="CEP26-OutdoorTech-DeepDive.pdf" target="_blank"><img src="art-cepro-outdoor.jpg" alt="CE Pro Outdoor Technology report cover" width="600" loading="lazy"></a>
+        <div class="hc-body">
+          <span class="hc-sample-tag hc-tag-feature">Industry Report</span>
+          <h4>Outdoor Technology Installations on the Rise in 2025</h4>
+          <p>CE Pro's 2026 Outdoor Technology research: 47% of integrators saw outdoor installs increase, nearly 70% expect growth in 2026, and projects now reach well beyond audio into video, networking, and security.</p>
+          <p class="hc-sample-pub">CE Pro</p>
+          <a class="hc-read-link" href="CEP26-OutdoorTech-DeepDive.pdf" target="_blank">Read the report →</a>
+        </div>
       </div>
-      <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-feature">Industry Report</span>
-        <h4>Steadiness Prevailed in 2025, with Integrators Bullish on What Comes Next</h4>
-        <p>CE Pro's 2026 Immersive Home Entertainment report: large screens, immersive audio, and a new kind of flex space are reshaping the home entertainment business.</p>
-        <p class="hc-sample-pub">CE Pro</p>
-        <a class="hc-read-link" href="CEP26-HomeEntertainment-DeepDive.pdf" target="_blank">Read the report →</a>
+      <div class="hc-sample has-art">
+        <a class="hc-art" href="CEP26-HomeEntertainment-DeepDive.pdf" target="_blank"><img src="art-cepro-home-entertainment.jpg" alt="CE Pro Home Entertainment Deep Dive, first page" width="600" loading="lazy"></a>
+        <div class="hc-body">
+          <span class="hc-sample-tag hc-tag-feature">Industry Report</span>
+          <h4>Steadiness Prevailed in 2025, with Integrators Bullish on What Comes Next</h4>
+          <p>CE Pro's 2026 Immersive Home Entertainment report: large screens, immersive audio, and a new kind of flex space are reshaping the home entertainment business.</p>
+          <p class="hc-sample-pub">CE Pro</p>
+          <a class="hc-read-link" href="CEP26-HomeEntertainment-DeepDive.pdf" target="_blank">Read the report →</a>
+        </div>
       </div>
-      <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-feature">Industry Report</span>
-        <h4>Networking Takes Over as the Backbone of Smart Home Business</h4>
-        <p>CE Pro's 2026 Control and Networking report: unified control is declining while demand for robust networking grows, with insights from two integrator CEOs.</p>
-        <p class="hc-sample-pub">CE Pro</p>
-        <a class="hc-read-link" href="CEP26-NetworkingControl-DeepDive.pdf" target="_blank">Read the report →</a>
+      <div class="hc-sample has-art">
+        <a class="hc-art" href="CEP26-NetworkingControl-DeepDive.pdf" target="_blank"><img src="art-cepro-networking-control.jpg" alt="CE Pro Networking and Control Deep Dive, first page" width="600" loading="lazy"></a>
+        <div class="hc-body">
+          <span class="hc-sample-tag hc-tag-feature">Industry Report</span>
+          <h4>Networking Takes Over as the Backbone of Smart Home Business</h4>
+          <p>CE Pro's 2026 Control and Networking report: unified control is declining while demand for robust networking grows, with insights from two integrator CEOs.</p>
+          <p class="hc-sample-pub">CE Pro</p>
+          <a class="hc-read-link" href="CEP26-NetworkingControl-DeepDive.pdf" target="_blank">Read the report →</a>
+        </div>
       </div>
     </div>
   </section>

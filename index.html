@@ -110,6 +110,14 @@
       .hc-resource-card { flex-direction: column; }
       .hc-resource-strip { padding: 0 20px 40px; }
     }
+    /* Article art: thumbnail on the left of cards that have art */
+    .hc-sample.has-art { flex-direction: row; gap: 16px; align-items: flex-start; }
+    .hc-body { display: flex; flex-direction: column; flex: 1; min-width: 0; align-self: stretch; }
+    .hc-art { flex: 0 0 96px; display: block; border-radius: 3px; overflow: hidden; border: 1px solid #e8e5de; box-shadow: 0 1px 2px rgba(26,31,46,.12), 0 4px 12px rgba(26,31,46,.10); transition: transform .2s ease; }
+    .hc-art:hover { transform: translateY(-2px); }
+    .hc-art img { display: block; width: 100%; height: auto; }
+    @media (prefers-reduced-motion: reduce) { .hc-art { transition: none; } }
+    @media (max-width: 768px) { .hc-art { flex-basis: 80px; } }
   </style>
 </head>
 <body>
@@ -203,12 +211,15 @@
       <a href="work.html">View all samples →</a>
     </div>
     <div class="hc-samples">
-      <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-cover">Cover Story</span>
-        <h4>Can AI Technology Really Stop School Violence Before It Happens?</h4>
-        <p>The July/August 2026 cover story for Security Executive, AI-powered threat detection in K-12 schools.</p>
-        <p class="hc-sample-pub">Security Executive</p>
-        <a class="hc-read-link" href="Security-Executive-JulyAugust-2026.pdf" target="_blank">Read the issue →</a>
+      <div class="hc-sample has-art">
+        <a class="hc-art" href="Security-Executive-JulyAugust-2026.pdf" target="_blank"><img src="art-se-k12-cover.jpg" alt="Security Executive July/August 2026 cover: AI + School Security" width="600" loading="lazy"></a>
+        <div class="hc-body">
+          <span class="hc-sample-tag hc-tag-cover">Cover Story</span>
+          <h4>Can AI Technology Really Stop School Violence Before It Happens?</h4>
+          <p>The July/August 2026 cover story for Security Executive, AI-powered threat detection in K-12 schools.</p>
+          <p class="hc-sample-pub">Security Executive</p>
+          <a class="hc-read-link" href="Security-Executive-JulyAugust-2026.pdf" target="_blank">Read the issue →</a>
+        </div>
       </div>
       <div class="hc-sample">
         <span class="hc-sample-tag hc-tag-cover">Cover Story</span>
@@ -217,12 +228,15 @@
         <p class="hc-sample-pub">Security Executive / SecurityInfoWatch</p>
         <a class="hc-read-link" href="https://www.securityinfowatch.com/ai/article/55398888/how-technology-collaboration-and-public-private-partnerships-are-transforming-urban-security" target="_blank">Read article →</a>
       </div>
-      <div class="hc-sample">
-        <span class="hc-sample-tag hc-tag-tech">Technology Feature</span>
-        <h4>Outdoor Technology Installations on the Rise in 2025</h4>
-        <p>CE Pro's 2026 Outdoor Technology report, survey data and integrator insights on backyard AV, networking, and security.</p>
-        <p class="hc-sample-pub">CE Pro</p>
-        <a class="hc-read-link" href="CEP26-OutdoorTech-DeepDive.pdf" target="_blank">Read the report →</a>
+      <div class="hc-sample has-art">
+        <a class="hc-art" href="CEP26-OutdoorTech-DeepDive.pdf" target="_blank"><img src="art-cepro-outdoor.jpg" alt="CE Pro Outdoor Technology report cover" width="600" loading="lazy"></a>
+        <div class="hc-body">
+          <span class="hc-sample-tag hc-tag-tech">Technology Feature</span>
+          <h4>Outdoor Technology Installations on the Rise in 2025</h4>
+          <p>CE Pro's 2026 Outdoor Technology report, survey data and integrator insights on backyard AV, networking, and security.</p>
+          <p class="hc-sample-pub">CE Pro</p>
+          <a class="hc-read-link" href="CEP26-OutdoorTech-DeepDive.pdf" target="_blank">Read the report →</a>
+        </div>
       </div>
     </div>
   </section>
